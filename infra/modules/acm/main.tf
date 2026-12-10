@@ -1,4 +1,4 @@
-#Create Hosted Zone
+#Pull Hosted Zone
 data "aws_route53_zone" "primary" {
   name = var.my_domain
 }
